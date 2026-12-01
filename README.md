@@ -29,7 +29,7 @@ RMSE is measured in the dataset's target units; the California Housing target is
 |---|---|
 | [`California_Housing_.ipynb`](California_Housing_.ipynb) | Data exploration, leakage-free preprocessing, model tuning, test-set comparison, diagnostics, and interpretation. |
 | [`GAM_Simulation_Colab.ipynb`](GAM_Simulation_Colab.ipynb) | Controlled experiments varying sample size, feature count, signal-to-noise ratio, and feature correlation. |
-| [`Nonlinear Modelling of California Housing.pdf`](Nonlinear%20Modelling%20of%20California%20Housing.pdf) | Full project report (PDF). |
+| [`Nonlinear Modelling of California Housing Values.pdf`](Nonlinear%20Modelling%20of%20California%20Housing%20Values.pdf) | Full project report (PDF). |
 | [`requirements.txt`](requirements.txt) | Pinned Python package versions for reproducibility. |
 
 ## Methods at a glance
@@ -62,3 +62,4 @@ The spatial GAM improves on the additive GAM and OLS while providing smooth effe
 ## Data source
 
 California Housing dataset documentation: [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html).
+
