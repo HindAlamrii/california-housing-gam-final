@@ -4,6 +4,14 @@
 
 This project pairs a controlled simulation, where the true signal is known, with an empirical housing prediction task. The goal is to see when smooth, interpretable GAM effects work well—and when more flexible ensemble models predict better.
 
+## In plain language
+
+Each row in the California Housing data describes a small area in California, not one individual house. The data include details such as local income, house age, and location, along with the area's median house value.
+
+The project compares several ways to predict that value. A standard linear model looks for straight-line relationships. A GAM can learn smoother curved relationships and lets us plot them, which helps explain what the model learned. Random Forest and XGBoost are included as stronger prediction benchmarks.
+
+The simulation is a separate practice setting where we choose the true patterns ourselves. That lets us check whether the GAM can recover those patterns when we change the amount of data, noise, and feature relationships.
+
 ## What the study finds
 
 | Analysis | Result |
@@ -54,4 +62,3 @@ The spatial GAM improves on the additive GAM and OLS while providing smooth effe
 ## Data source
 
 California Housing dataset documentation: [scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html).
-
